@@ -1,0 +1,14 @@
+C:\Users\DELL\source\repos\ice task 3\ice task 3\bin\Debug\net10.0\ICE TASK 1.exe
+C:\Users\DELL\source\repos\ice task 3\ice task 3\bin\Debug\net10.0\ICE TASK 1.deps.json
+C:\Users\DELL\source\repos\ice task 3\ice task 3\bin\Debug\net10.0\ICE TASK 1.runtimeconfig.json
+C:\Users\DELL\source\repos\ice task 3\ice task 3\bin\Debug\net10.0\ICE TASK 1.dll
+C:\Users\DELL\source\repos\ice task 3\ice task 3\bin\Debug\net10.0\ICE TASK 1.pdb
+C:\Users\DELL\source\repos\ice task 3\ice task 3\obj\Debug\net10.0\ICE TASK 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\DELL\source\repos\ice task 3\ice task 3\obj\Debug\net10.0\ICE TASK 1.AssemblyInfoInputs.cache
+C:\Users\DELL\source\repos\ice task 3\ice task 3\obj\Debug\net10.0\ICE TASK 1.AssemblyInfo.cs
+C:\Users\DELL\source\repos\ice task 3\ice task 3\obj\Debug\net10.0\ICE TASK 1.csproj.CoreCompileInputs.cache
+C:\Users\DELL\source\repos\ice task 3\ice task 3\obj\Debug\net10.0\ICE TASK 1.dll
+C:\Users\DELL\source\repos\ice task 3\ice task 3\obj\Debug\net10.0\refint\ICE TASK 1.dll
+C:\Users\DELL\source\repos\ice task 3\ice task 3\obj\Debug\net10.0\ICE TASK 1.pdb
+C:\Users\DELL\source\repos\ice task 3\ice task 3\obj\Debug\net10.0\ICE TASK 1.genruntimeconfig.cache
+C:\Users\DELL\source\repos\ice task 3\ice task 3\obj\Debug\net10.0\ref\ICE TASK 1.dll
